@@ -61,7 +61,7 @@ A React-based web application for browsing and renting camper vans. Users can ex
 bash
 ```
 git clone https://github.com/lioipu/vanlife.git
-cd camper-van-rental
+cd vanlife
 ```
 ## 2. Install dependencies
 ```
